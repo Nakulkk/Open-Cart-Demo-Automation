@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OpenCartRestAssuredSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="AddressCrudApiTests(failed)" verbose="0">
+    <classes>
+      <class name="com.opencart.api.OpenCartAddressCrudTest">
+        <methods>
+          <include name="configureRestAssured"/>
+          <include name="readAddress"/>
+          <include name="deleteAddress"/>
+          <include name="createAddress"/>
+          <include name="updateAddress"/>
+        </methods>
+      </class> <!-- com.opencart.api.OpenCartAddressCrudTest -->
+    </classes>
+  </test> <!-- AddressCrudApiTests(failed) -->
+</suite> <!-- Failed suite [OpenCartRestAssuredSuite] -->

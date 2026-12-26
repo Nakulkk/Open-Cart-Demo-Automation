@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OpenCartRestAssuredSuite">
+  <test name="AddressCrudApiTests">
+    <classes>
+      <class name="com.opencart.api.OpenCartAddressCrudTest"/>
+    </classes>
+  </test>
+</suite>

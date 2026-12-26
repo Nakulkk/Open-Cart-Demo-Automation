@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-23T19:49:15 IST" name="OpenCartRestAssuredSuite" finished-at="2026-12-23T19:49:23 IST" duration-ms="8154">
+    <groups>
+    </groups>
+    <test started-at="2026-12-23T19:49:15 IST" name="AddressCrudApiTests" finished-at="2026-12-23T19:49:23 IST" duration-ms="8154">
+      <class name="com.opencart.api.OpenCartAddressCrudTest">
+        <test-method is-config="true" signature="configureRestAssured()[pri:0, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:15 IST" name="configureRestAssured" finished-at="2026-12-23T19:49:16 IST" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureRestAssured -->
+        <test-method signature="verifyLoginPageAndInvalidCredentials()[pri:1, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:16 IST" name="verifyLoginPageAndInvalidCredentials" finished-at="2026-12-23T19:49:18 IST" duration-ms="2586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageAndInvalidCredentials -->
+        <test-method signature="verifyValidLoginAndCustomerSession()[pri:2, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:18 IST" name="verifyValidLoginAndCustomerSession" finished-at="2026-12-23T19:49:20 IST" duration-ms="1295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidLoginAndCustomerSession -->
+        <test-method signature="createAddress()[pri:3, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:20 IST" name="createAddress" finished-at="2026-12-23T19:49:20 IST" duration-ms="270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAddress -->
+        <test-method signature="readAddress()[pri:4, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:20 IST" name="readAddress" finished-at="2026-12-23T19:49:20 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- readAddress -->
+        <test-method signature="updateAddress()[pri:5, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:20 IST" name="updateAddress" finished-at="2026-12-23T19:49:21 IST" duration-ms="419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateAddress -->
+        <test-method signature="deleteAddress()[pri:6, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:21 IST" name="deleteAddress" finished-at="2026-12-23T19:49:23 IST" duration-ms="2323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAddress -->
+        <test-method is-config="true" signature="writeApiResponses()[pri:0, instance:com.opencart.api.OpenCartAddressCrudTest@318ba8c8]" started-at="2026-12-23T19:49:23 IST" name="writeApiResponses" finished-at="2026-12-23T19:49:23 IST" duration-ms="375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- writeApiResponses -->
+      </class> <!-- com.opencart.api.OpenCartAddressCrudTest -->
+    </test> <!-- AddressCrudApiTests -->
+  </suite> <!-- OpenCartRestAssuredSuite -->
+</testng-results>
